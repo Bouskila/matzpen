@@ -1,0 +1,790 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "רמת קושי": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Difficulty"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "רמת קושי"
+          }
+        }
+      }
+    },
+    "שחק": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שחק"
+          }
+        }
+      }
+    },
+    "איך משחקים?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to play"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "איך משחקים?"
+          }
+        }
+      }
+    },
+    "שיא אישי": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personal best"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שיא אישי"
+          }
+        }
+      }
+    },
+    "ניקוד": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Score"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ניקוד"
+          }
+        }
+      }
+    },
+    "כוכבים": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stars"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "כוכבים"
+          }
+        }
+      }
+    },
+    "שלב": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Level"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שלב"
+          }
+        }
+      }
+    },
+    "קל": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Easy"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "קל"
+          }
+        }
+      }
+    },
+    "בינוני": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medium"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "בינוני"
+          }
+        }
+      }
+    },
+    "קשה": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hard"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "קשה"
+          }
+        }
+      }
+    },
+    "שלב %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Level %lld"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שלב %lld"
+          }
+        }
+      }
+    },
+    "שלב %lld · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Level %lld · %@"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שלב %lld · %@"
+          }
+        }
+      }
+    },
+    "יציאה": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exit"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "יציאה"
+          }
+        }
+      }
+    },
+    "התחלה מחדש": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "התחלה מחדש"
+          }
+        }
+      }
+    },
+    "מהלכים שנותרו": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moves left"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מהלכים שנותרו"
+          }
+        }
+      }
+    },
+    "יעד": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Target"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "יעד"
+          }
+        }
+      }
+    },
+    "רמז": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "רמז"
+          }
+        }
+      }
+    },
+    "שימוש ברמז מגביל את השלב לשני כוכבים": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Using a hint limits this level to two stars"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שימוש ברמז מגביל את השלב לשני כוכבים"
+          }
+        }
+      }
+    },
+    "נגמרו המהלכים": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Out of moves"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "נגמרו המהלכים"
+          }
+        }
+      }
+    },
+    "ביטול מהלך": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ביטול מהלך"
+          }
+        }
+      }
+    },
+    "רמז: לחצו על האריח המסומן": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint: tap the highlighted tile"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "רמז: לחצו על האריח המסומן"
+          }
+        }
+      }
+    },
+    "מכאן כבר קשה להגיע לפתרון. כדאי לבטל מהלך.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It's hard to solve from here. Try undoing a move."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מכאן כבר קשה להגיע לפתרון. כדאי לבטל מהלך."
+          }
+        }
+      }
+    },
+    "שיא חדש!": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New best!"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שיא חדש!"
+          }
+        }
+      }
+    },
+    "לשלב הבא": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next level"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לשלב הבא"
+          }
+        }
+      }
+    },
+    "שחק שוב": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play again"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שחק שוב"
+          }
+        }
+      }
+    },
+    "מסך הבית": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מסך הבית"
+          }
+        }
+      }
+    },
+    "%lld מתוך 3 כוכבים": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld of 3 stars"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld מתוך 3 כוכבים"
+          }
+        }
+      }
+    },
+    "מהלכים": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moves"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מהלכים"
+          }
+        }
+      }
+    },
+    "רמזים": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hints"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "רמזים"
+          }
+        }
+      }
+    },
+    "מושלם!": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfect!"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מושלם!"
+          }
+        }
+      }
+    },
+    "כל הכבוד!": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Well done!"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "כל הכבוד!"
+          }
+        }
+      }
+    },
+    "השלב הושלם": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Level complete"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "השלב הושלם"
+          }
+        }
+      }
+    },
+    "לחיצה מוסיפה טעינה לאריח ולשכן שהחץ מצביע אליו.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tapping adds a charge to the tile and to the neighbor its arrow points at."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לחיצה מוסיפה טעינה לאריח ולשכן שהחץ מצביע אליו."
+          }
+        }
+      }
+    },
+    "לפני הלחיצה ואחריה": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before and after the tap"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לפני הלחיצה ואחריה"
+          }
+        }
+      }
+    },
+    "אחרי כל לחיצה החץ מסתובב 90° עם כיוון השעון.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After each tap the arrow turns 90° clockwise."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "אחרי כל לחיצה החץ מסתובב 90° עם כיוון השעון."
+          }
+        }
+      }
+    },
+    "חץ למעלה, אחר כך ימינה, אחר כך למטה": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrow up, then right, then down"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "חץ למעלה, אחר כך ימינה, אחר כך למטה"
+          }
+        }
+      }
+    },
+    "הטעינה עולה 0, 1, 2 וחוזרת ל-0. כבו את כל האריחים לפני שנגמרים המהלכים.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charge goes 0, 1, 2 and back to 0. Turn every tile off before you run out of moves."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הטעינה עולה 0, 1, 2 וחוזרת ל-0. כבו את כל האריחים לפני שנגמרים המהלכים."
+          }
+        }
+      }
+    },
+    "אריח כבוי, טעינה 1, טעינה 2, ושוב כבוי": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off, charge 1, charge 2, and off again"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "אריח כבוי, טעינה 1, טעינה 2, ושוב כבוי"
+          }
+        }
+      }
+    },
+    "3 כוכבים: פתרון בתוך היעד. שימוש ברמז מגביל ל-2 כוכבים.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 stars: solve within the target. A hint limits you to 2 stars."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 כוכבים: פתרון בתוך היעד. שימוש ברמז מגביל ל-2 כוכבים."
+          }
+        }
+      }
+    },
+    "הבנתי": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Got it"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הבנתי"
+          }
+        }
+      }
+    },
+    "חץ למעלה": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "arrow up"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "חץ למעלה"
+          }
+        }
+      }
+    },
+    "חץ ימינה": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "arrow right"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "חץ ימינה"
+          }
+        }
+      }
+    },
+    "חץ למטה": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "arrow down"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "חץ למטה"
+          }
+        }
+      }
+    },
+    "חץ שמאלה": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "arrow left"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "חץ שמאלה"
+          }
+        }
+      }
+    },
+    ", אל מחוץ ללוח": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", pointing off the board"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", אל מחוץ ללוח"
+          }
+        }
+      }
+    },
+    "שורה %lld, עמודה %lld משמאל": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Row %lld, column %lld from the left"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שורה %lld, עמודה %lld משמאל"
+          }
+        }
+      }
+    },
+    ", מסומן ברמז": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", highlighted by hint"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", מסומן ברמז"
+          }
+        }
+      }
+    },
+    "טעינה %lld מתוך 2, %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charge %lld of 2, %@"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "טעינה %lld מתוך 2, %@"
+          }
+        }
+      }
+    },
+    "מוסיף טעינה לאריח ולאריח שהחץ מצביע אליו, ומסובב את החץ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adds a charge to this tile and the one its arrow points at, then turns the arrow"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מוסיף טעינה לאריח ולאריח שהחץ מצביע אליו, ומסובב את החץ"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
